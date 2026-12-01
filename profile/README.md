@@ -1,6 +1,6 @@
 # Arden Meridian
 
-**Overhead insight. Ground-level decisions.**
+**Intelligence beyond boundaries.**
 
 Arden Meridian is a geospatial intelligence company focused on helping organizations make faster, clearer property and site decisions using satellite imagery, public data, structured analysis, and modern software.
 
